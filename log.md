@@ -40,3 +40,9 @@ Times are local (UTC+1), 24 December 2026. Work by Claude (AI agent) in one sess
 
 - The submission form asks to confirm that every reference was opened. Opened: the paper by Amiet and Weigert listed on the problem page (arXiv:quant-ph/0004060, on the contraction of the spin kernel to the particle kernel; nothing on signs or ordering of the eigenvalues) and the DLMF sections with the formulas used (14.10, 18.5, 34.1, 34.2).
 - `proof.md`: the textbook cited from memory was replaced by these sources; the positivity of $\langle j,j;L,0|j,j\rangle$ and the two Legendre identities are now tied to explicit DLMF formulas. No change to statements, code or certificate.
+
+## After issue #6920 (21:30–21:45)
+
+- The repository was made public at 18:37 (17:37 UTC) with the first commit; the filing of the issue waited for the contributor's approval of the revised references.
+- When re-checking the issue list before filing, issue #6920 was found (filed at 21:07, i.e. 20:07 UTC): same two statements, proved through a binomial expansion with positive weights and central differences, with the ratio bound $(4j+1)/(4j+3)$ and the expansion $|\Delta_{j,j-k}|=2-(2k+1)/(2j)+o(1/j)$. Its proof was read; its program was not run. Both arguments start from the kernel written as a function of the Casimir matrix applied to the top state; the rest differs.
+- Added after reading it: the Corollary of `proof.md` (ratio below $\sqrt{j/(j+1)}$), a direct consequence of Theorem 2, and check C5 in `verify.py`. Certificate regenerated; independent program run again.

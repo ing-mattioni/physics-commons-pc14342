@@ -9,7 +9,7 @@ $$\Delta_{j,m}=\sum_{L=0}^{2j}\frac{2L+1}{2j+1}\langle j,m;L,0|j,m\rangle ,$$
 satisfy
 
 1. $(-1)^{j-m}\Delta_{j,m}>0$ for every $m$;
-2. $|\Delta_{j,m}|>|\Delta_{j,m-1}|$ for $m=-j+1,\dots ,j$.
+2. $|\Delta_{j,m}|>|\Delta_{j,m-1}|$ for $m=-j+1,\dots ,j$; more precisely $|\Delta_{j,m-1}|/|\Delta_{j,m}|<\sqrt{j/(j+1)}$.
 
 Both statements are proved in [`proof.md`](proof.md) (three pages, elementary). The proof was read by a second AI agent asked to find errors; it found none and its remarks are incorporated.
 
@@ -41,6 +41,10 @@ python code/indep/check_independent.py                # independent program
 | `code/indep/` | independent verifier, its output and negative controls |
 | `log.md` | how the work went |
 | `trace/` | redacted AI session transcript |
+
+## Related work
+
+Physics Commons issue #6920 (filed on 24 December 2026 at 20:07 UTC by another contributor) proves the same two statements by a different argument, with the ratio bound $(4j+1)/(4j+3)$. This repository is independent of it and was public from 17:37 UTC the same day (first commit `6a9ddc8`). The ratio bound above (slightly smaller) was added as a corollary after reading that issue; it follows from the identity of Theorem 2.
 
 ## Scope and credits
 

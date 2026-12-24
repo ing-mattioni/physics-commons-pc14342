@@ -90,6 +90,11 @@ $$g(x)-g(x+1)=e(x)+e(x+1),\qquad e=(F\kappa)(M)\,\delta_0,\qquad e(x)>0 .$$
 
 Theorems 1 and 2 are the two claims of the conjecture.
 
+**Corollary (ratio bound).** For $m=-j+1,\dots ,j$,
+$$\frac{|\Delta_{j,m-1}|}{|\Delta_{j,m}|}<\sqrt{\frac{d-1}{d+1}}=\sqrt{\frac{j}{j+1}} .$$
+
+*Proof.* $e=\kappa(M)\,g$ and $\kappa(M)=\sum_nk_nM^n$ with $k_n>0$; since $g>0$ and $M$ has positive diagonal, $e(x)>k_0\,g(x)$ for every $x$, where $k_0=\kappa(0)=1/(d+\sqrt{d^2-1})$. Theorem 2 gives $g(x)-g(x+1)>k_0\,(g(x)+g(x+1))$, i.e. $g(x+1)/g(x)<(1-k_0)/(1+k_0)=\sqrt{(d-1)/(d+1)}$. $\square$
+
 ## 4. Remarks
 
 - *Identity (2) on the grid.* Term by term in $\beta_L$, (2) is the relation $(2L+1)[Q_L(x)+Q_L(x+1)]=(d-L-1)[Q_{L+1}(x)-Q_{L+1}(x+1)]-(d+L)[Q_{L-1}(x)-Q_{L-1}(x+1)]$ for $0\le x\le N-1$, with $Q_{-1}=0$ and no $Q_{N+1}$ term (its coefficient is 0).
@@ -99,7 +104,7 @@ Theorems 1 and 2 are the two claims of the conjecture.
 
 ## 5. What was checked by computer
 
-`verify.py` (exact rational and ball arithmetic) checks, for every $2j\le199$: the eigen-equation $\Theta Q_L=\lambda_LQ_L$ and Lemma 2; the grid form of identity (2); the algebra of Lemma 4; the two claims; $e>0$ and the identity of Theorem 2. On smaller ranges: agreement with Clebsch–Gordan coefficients, Lemma 1, Lemma 3, positivity of 64 Taylor coefficients of $\kappa$. An independent program repeats the checks with Clebsch–Gordan coefficients from Racah's formula. See `spec.md`. The proof above does not depend on these runs.
+`verify.py` (exact rational and ball arithmetic) checks, for every $2j\le199$: the eigen-equation $\Theta Q_L=\lambda_LQ_L$ and Lemma 2; the grid form of identity (2); the algebra of Lemma 4; the two claims; $e>0$ and the identity of Theorem 2; the ratio bound of the Corollary. On smaller ranges: agreement with Clebsch–Gordan coefficients, Lemma 1, Lemma 3, positivity of 64 Taylor coefficients of $\kappa$. An independent program repeats the checks with Clebsch–Gordan coefficients from Racah's formula. See `spec.md`. The proof above does not depend on these runs.
 
 ## References
 

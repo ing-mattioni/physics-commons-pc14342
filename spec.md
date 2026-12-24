@@ -38,6 +38,7 @@ Certified (interval or ball arithmetic; a test passes only if the sign is decide
 | C2 | $(N-x)\,g(x)>(x+1)\,g(x+1)$ |
 | C3 | $g(x)>g(x+1)$ (second claim of the theorem) |
 | C4 | $e(x)>0$ for all $x$, and $g(x)-g(x+1)-e(x)-e(x+1)$ is an interval containing 0 of radius below $2^{-64}$ |
+| C5 | $g(x+1)<\sqrt{(d-1)/(d+1)}\;g(x)$ (corollary; not in the independent program) |
 
 Smaller ranges:
 

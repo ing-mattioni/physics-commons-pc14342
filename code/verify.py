@@ -21,6 +21,7 @@ Certified checks (ball arithmetic, Arb), for every d in the range:
   C2  (N-x) g(x) > (x+1) g(x+1)                  (remark)
   C3  g(x) > g(x+1)                              (theorem 2)
   C4  e(x) > 0 and g(x)-g(x+1) = e(x)+e(x+1)     (the identity that proves theorem 2)
+  C5  g(x+1) < sqrt((d-1)/(d+1)) g(x)            (corollary)
 Checks on a smaller range:
   I4  <j,m;L,0|j,m> = beta_L Q_L(x) against sympy's Clebsch-Gordan coefficients (exact)
   I5  sum_x Q_L(x) C(N,x) s^x (1-s)^(N-x) = P_L(1-2s) as polynomials (exact)
@@ -145,6 +146,7 @@ def check_d(d):
             'C2': [(N - x) * g[x] - (x + 1) * g[x + 1] for x in range(N)],
             'C3': [g[x] - g[x + 1] for x in range(N)],
             'C4e': [v for v in e],
+            'C5': [(arb(d - 1) / arb(d + 1)).sqrt() * g[x] - g[x + 1] for x in range(N)],
         }
         decided = all(all((v > 0) or (v < 0) for v in vals) for vals in tests.values())
         tight = all(float(r.rad()) < 2.0 ** -64 for r in res)
@@ -272,7 +274,7 @@ def main():
         print(f'K2 for d = 2..{args.small} (64 Taylor coefficients, largest gap {worst:.1e}): '
               f'{"PASS" if glob["K2"] else "FAIL"}', flush=True)
         ok &= glob['K2']
-    rows, keys = [], ('I1', 'I2', 'I3', 'H', 'K1', 'C1', 'C2', 'C3', 'C4')
+    rows, keys = [], ('I1', 'I2', 'I3', 'H', 'K1', 'C1', 'C2', 'C3', 'C4', 'C5')
     for d in range(args.dmin, args.dmax + 1):
         r = check_d(d)
         rows.append(r)
