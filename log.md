@@ -36,7 +36,7 @@ Times are local (UTC+1), 24 December 2026. Work by Claude (AI agent) in one sess
 - After the first report the note was made self-contained: the closed form of $\langle j,j;L,0|j,j\rangle$ is proved (Lemma 2) instead of quoted.
 - Certificate regenerated with the extended K1; independent program run again on it.
 
-## Before filing (18:45–19:00)
+## Before filing (18:25–18:45)
 
 - The submission form asks to confirm that every reference was opened. Opened: the paper by Amiet and Weigert listed on the problem page (arXiv:quant-ph/0004060, on the contraction of the spin kernel to the particle kernel; nothing on signs or ordering of the eigenvalues) and the DLMF sections with the formulas used (14.10, 18.5, 34.1, 34.2).
 - `proof.md`: the textbook cited from memory was replaced by these sources; the positivity of $\langle j,j;L,0|j,j\rangle$ and the two Legendre identities are now tied to explicit DLMF formulas. No change to statements, code or certificate.
