@@ -33,7 +33,7 @@ $P_L$ are the Legendre polynomials, $P_{-1}=0$; a prime on $P_L$, $W$, $V$, $r$ 
 $$t_L(x)=\sqrt{\tfrac{2L+1}{d}}\,\langle j,j-x;L,0\,|\,j,j-x\rangle ,\qquad L=0,\dots ,N,$$
 is an orthonormal eigenbasis of $\Theta$ with $\Theta t_L=\lambda_L t_L$.
 
-The first entry of an eigenvector of a tridiagonal matrix with non-zero entries next to the diagonal cannot vanish, and $\langle j,j;L,0|j,j\rangle\ge0$ by the Condon–Shortley convention; so $t_L(0)>0$ and we put $Q_L=t_L/t_L(0)$, $Q_L(0)=1$ ($Q_L$ is a Hahn polynomial).
+The first entry of an eigenvector of a tridiagonal matrix with non-zero entries next to the diagonal cannot vanish, and $\langle j,j;L,0|j,j\rangle\ge0$: in the explicit formula for the Clebsch–Gordan coefficients [DLMF (34.1.1), (34.2.4)] the sum reduces to its term $s=0$ when $m_1=j_1$, and the two sign factors cancel. So $t_L(0)>0$ and we put $Q_L=t_L/t_L(0)$, $Q_L(0)=1$ ($Q_L$ is a Hahn polynomial).
 
 **Lemma 1 (Bernstein–Legendre).** With $B_x(s)=\binom Nx s^x(1-s)^{N-x}$,
 $$\sum_{x=0}^{N}Q_L(x)\,B_x(s)=P_L(1-2s).$$
@@ -43,7 +43,7 @@ $\mathcal L B_x=u_x(B_x-B_{x+1})+u_{x-1}(B_x-B_{x-1})$; since $\Theta$ is symmet
 
 **Lemma 2 (stretched coefficient).** $\langle j,j;L,0|j,j\rangle=\beta_L$, i.e. $t_L(0)^2=(2L+1)\,b_L/d$ and $\sum_xQ_L(x)^2=\dfrac{d}{(2L+1)\,b_L}$.
 
-*Proof.* Let $c(x)=\int_0^1B_x(s)\,P_L(1-2s)\,ds$. Since $\mathcal L$ is symmetric for $\int_0^1$ on polynomials, $(\Theta c)(x)=\int_0^1(\mathcal LB_x)P_L=\int_0^1B_x\,\mathcal LP_L=\lambda_Lc(x)$, so $c=c(0)\,Q_L$. By Rodrigues' formula and $L$ integrations by parts, $c(0)=\int_0^1(1-s)^NP_L(1-2s)\,ds=\dfrac{N!^2}{(N-L)!\,(N+L+1)!}=\dfrac{b_L}{d}$. By Lemma 1, $\sum_xQ_L(x)c(x)=\int_0^1P_L(1-2s)^2ds=\frac1{2L+1}$. Hence $\sum_xQ_L(x)^2=\frac{d}{(2L+1)b_L}$, and $t_L(0)=\bigl(\sum_xQ_L(x)^2\bigr)^{-1/2}$. $\square$
+*Proof.* Let $c(x)=\int_0^1B_x(s)\,P_L(1-2s)\,ds$. Since $\mathcal L$ is symmetric for $\int_0^1$ on polynomials, $(\Theta c)(x)=\int_0^1(\mathcal LB_x)P_L=\int_0^1B_x\,\mathcal LP_L=\lambda_Lc(x)$, so $c=c(0)\,Q_L$. By Rodrigues' formula [DLMF (18.5.5)] and $L$ integrations by parts, $c(0)=\int_0^1(1-s)^NP_L(1-2s)\,ds=\dfrac{N!^2}{(N-L)!\,(N+L+1)!}=\dfrac{b_L}{d}$. By Lemma 1, $\sum_xQ_L(x)c(x)=\int_0^1P_L(1-2s)^2ds=\frac1{2L+1}$. Hence $\sum_xQ_L(x)^2=\frac{d}{(2L+1)b_L}$, and $t_L(0)=\bigl(\sum_xQ_L(x)^2\bigr)^{-1/2}$. $\square$
 
 Then
 $$\Delta=\sum_L\sqrt{\tfrac{2L+1}{d}}\,t_L=\sum_L b_L^{-1/2}\,t_L(0)\,t_L=F(\Theta)\,\delta_0,\qquad F(\lambda_L)=b_L^{-1/2}, \tag{1}$$
@@ -71,7 +71,7 @@ $$\Delta(x)+\Delta(x+1)=\Gamma(x)-\Gamma(x+1). \tag{2}$$
 $p'(s)=N\sum_x(c_{x+1}-c_x)B^{N-1}_x$ and $p=\sum_x[(1-s)c_x+sc_{x+1}]B^{N-1}_x$ give
 $\sum_x(c_x+c_{x+1})B^{N-1}_x=2p+(1-2s)p'(s)/N$. Since the $B^{N-1}_x$ are a basis and $d/ds=-2\,d/d\zeta$, (2) is equivalent to
 $$N\,W-\zeta\,W'=V' \qquad(\text{derivatives in }\zeta). \tag{3}$$
-Using $\zeta P_L'=LP_L+P_{L-1}'$ and $(2L+1)P_L=P_{L+1}'-P_{L-1}'$ (both valid for $L\ge0$ with $P_{-1}=0$),
+Using $\zeta P_L'=LP_L+P_{L-1}'$ and $(2L+1)P_L=P_{L+1}'-P_{L-1}'$ (valid for $L\ge0$ with $P_{-1}=0$; both follow in two lines from the recurrences [DLMF (14.10.3)–(14.10.5)] with $\mu=0$),
 $$d\,(NW-\zeta W')=\sum_{L=0}^{N}\beta_L\bigl[(N-L)P_{L+1}'-(N+L+1)P_{L-1}'\bigr]=\frac{d}{d\zeta}\sum_{k=1}^{N+1}\bigl[(d-k)\beta_{k-1}-(d+k+1)\beta_{k+1}\bigr]P_k$$
 (the terms with $P_{-1}'=P_0'=0$ drop out). From $b_k=b_{k-1}\frac{d-k}{d+k}$: $(d-k)\beta_{k-1}=\sqrt{d^2-k^2}\,\beta_k$ and $(d+k+1)\beta_{k+1}=\sqrt{d^2-(k+1)^2}\,\beta_k$, so the bracket equals $\beta_k\bigl(\sqrt{d^2-k^2}-\sqrt{d^2-(k+1)^2}\bigr)=(2k+1)\beta_k\kappa_k$ for $1\le k\le N$, and vanishes for $k=N+1$. This is $d\,V'$. $\square$
 
@@ -103,7 +103,9 @@ Theorems 1 and 2 are the two claims of the conjecture.
 
 ## References
 
-- J. Denis, J. Davis, R. B. Mann, J. Martin, Quantum 8, 1550 (2024), arXiv:2304.09006: the conjecture, eq. (12).
-- Textbook facts (irreducible tensor operators, Wigner–Eckart theorem, Condon–Shortley convention, Legendre polynomials): e.g. D. A. Varshalovich, A. N. Moskalev, V. K. Khersonskii, *Quantum Theory of Angular Momentum*, World Scientific (1988).
+- J. Denis, J. Davis, R. B. Mann, J. Martin, Quantum 8, 1550 (2024), arXiv:2304.09006: the eigenvalues, eq. (8), and the conjecture, eq. (12).
+- NIST Digital Library of Mathematical Functions (DLMF), https://dlmf.nist.gov/: §14.10 (recurrences of Legendre functions), §18.5 (Rodrigues formulas), §34.1 and §34.2 (Clebsch–Gordan coefficients and $3j$ symbols).
+
+Fact 1 is the textbook description of irreducible tensor operators (Wigner–Eckart theorem); no source is cited for it.
 
 The link between Bernstein coefficients of Legendre polynomials and Hahn (discrete Chebyshev) polynomials in Lemma 1 is classical; it is proved here to keep the note self-contained.
