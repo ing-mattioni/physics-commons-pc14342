@@ -1,0 +1,17 @@
+I4 for d = 2..8: PASS
+I5 for d = 2..24: PASS
+L1 for d = 2..24: PASS
+K2 for d = 2..24 (64 Taylor coefficients, largest gap 6.1e-44): PASS
+d=   2 2j=   1: I1 ok I2 ok I3 ok H ok K1 ok C1 ok C2 ok C3 ok C4 ok | max |D(x+1)/D(x)| = 0.267949 at x=0 | 3s
+d=   3 2j=   2: I1 ok I2 ok I3 ok H ok K1 ok C1 ok C2 ok C3 ok C4 ok | max |D(x+1)/D(x)| = 0.459818 at x=0 | 3s
+d=   4 2j=   3: I1 ok I2 ok I3 ok H ok K1 ok C1 ok C2 ok C3 ok C4 ok | max |D(x+1)/D(x)| = 0.594850 at x=0 | 3s
+d=   5 2j=   4: I1 ok I2 ok I3 ok H ok K1 ok C1 ok C2 ok C3 ok C4 ok | max |D(x+1)/D(x)| = 0.689090 at x=0 | 3s
+d=  25 2j=  24: I1 ok I2 ok I3 ok H ok K1 ok C1 ok C2 ok C3 ok C4 ok | max |D(x+1)/D(x)| = 0.957329 at x=0 | 3s
+d=  50 2j=  49: I1 ok I2 ok I3 ok H ok K1 ok C1 ok C2 ok C3 ok C4 ok | max |D(x+1)/D(x)| = 0.979370 at x=0 | 4s
+d=  75 2j=  74: I1 ok I2 ok I3 ok H ok K1 ok C1 ok C2 ok C3 ok C4 ok | max |D(x+1)/D(x)| = 0.986391 at x=0 | 5s
+d= 100 2j=  99: I1 ok I2 ok I3 ok H ok K1 ok C1 ok C2 ok C3 ok C4 ok | max |D(x+1)/D(x)| = 0.989846 at x=0 | 8s
+d= 125 2j= 124: I1 ok I2 ok I3 ok H ok K1 ok C1 ok C2 ok C3 ok C4 ok | max |D(x+1)/D(x)| = 0.991902 at x=0 | 13s
+d= 150 2j= 149: I1 ok I2 ok I3 ok H ok K1 ok C1 ok C2 ok C3 ok C4 ok | max |D(x+1)/D(x)| = 0.993266 at x=0 | 23s
+d= 175 2j= 174: I1 ok I2 ok I3 ok H ok K1 ok C1 ok C2 ok C3 ok C4 ok | max |D(x+1)/D(x)| = 0.994236 at x=0 | 39s
+d= 200 2j= 199: I1 ok I2 ok I3 ok H ok K1 ok C1 ok C2 ok C3 ok C4 ok | max |D(x+1)/D(x)| = 0.994962 at x=0 | 63s
+RESULT for d = 2..200: ALL PASS
