@@ -15,6 +15,16 @@ $$\Delta_{j,m}=\sum_{L=0}^{2j}\frac{2L+1}{2j+1}\,\langle j,m;L,0\,|\,j,m\rangle 
 
 In particular the $2j+1$ eigenvalues are non-zero and pairwise distinct, $\Delta_{j,j}$ is the largest and $\Delta_{j,j-1}$ the smallest.
 
+## Earlier work
+
+The preprint [WH] of X. Wang and X. Hou (public since 27 November 2026), which we did not know when this note was written, already contains:
+
+- claim 1 for every spin, by the same argument as section 2 below: the infinite product and a non-negative tridiagonal matrix ([WH], Theorem 3(a));
+- the weighted inequality of the second remark of section 4, hence claim 2 for $m\le\frac12$ ([WH], Theorem 3(b));
+- both claims for $j\le9$ ([WH], Theorem 3(d)).
+
+New here: claim 2 for all $m$ and every spin (section 3) and the ratio bound. Claims 1 and 2 give the inequality $\Delta_{j,j-1}\le\Delta_{j,m}\le\Delta_{j,j}$, which [WH] leaves open for $j\ge\frac{19}{2}$. Of [WH] we read the manuscript, where the proofs are sketches backed by a Lean formalisation; we did not check that formalisation.
+
 ## 0. Notation
 
 $d=2j+1$, $N=2j$, $x=j-m\in\{0,\dots ,N\}$, $\lambda_L=L(L+1)$,
@@ -98,8 +108,8 @@ $$\frac{|\Delta_{j,m-1}|}{|\Delta_{j,m}|}<\sqrt{\frac{d-1}{d+1}}=\sqrt{\frac{j}{
 ## 4. Remarks
 
 - *Identity (2) on the grid.* Term by term in $\beta_L$, (2) is the relation $(2L+1)[Q_L(x)+Q_L(x+1)]=(d-L-1)[Q_{L+1}(x)-Q_{L+1}(x+1)]-(d+L)[Q_{L-1}(x)-Q_{L-1}(x+1)]$ for $0\le x\le N-1$, with $Q_{-1}=0$ and no $Q_{N+1}$ term (its coefficient is 0).
-- *Weighted ordering.* $(Tp)(x)=(N-x)p(x)+(x+1)p(x+1)$, $x=0,\dots ,N-1$ (partial trace to spin $j-\tfrac12$) satisfies $T\Theta_d=\Theta_{d-1}T$ (direct computation) and $T\delta_0=N\delta_0$. With the same $F$ (its radius $\lambda_d$ exceeds the spectrum of $\Theta_{d-1}$), $ST\Delta=N\,F(M_{d-1})\delta_0>0$: $(j+m)\,|\Delta_{j,m}|>(j-m+1)\,|\Delta_{j,m-1}|$, stronger than claim 2 for $m\le0$.
-- *The exponent $\tfrac12$ matters.* $b_L$ are the eigenvalues of the Berezin transform. For $\Delta^{(\tau)}=b(\Theta)^{-\tau}\delta_0$ the proof of the signs works for every $\tau>0$, the ordering does not: for $\tau=1$, $|\Delta^{(1)}(0)|=d$ and $|\Delta^{(1)}(1)|=d(d-1)/2$.
+- *Weighted ordering.* $(Tp)(x)=(N-x)p(x)+(x+1)p(x+1)$, $x=0,\dots ,N-1$ (partial trace to spin $j-\tfrac12$) satisfies $T\Theta_d=\Theta_{d-1}T$ (direct computation) and $T\delta_0=N\delta_0$. With the same $F$ (its radius $\lambda_d$ exceeds the spectrum of $\Theta_{d-1}$), $ST\Delta=N\,F(M_{d-1})\delta_0>0$: $(j+m)\,|\Delta_{j,m}|>(j-m+1)\,|\Delta_{j,m-1}|$, stronger than claim 2 for $m\le0$. This inequality is [WH], Theorem 3(b).
+- *The exponent $\tfrac12$ matters.* $b_L$ are the eigenvalues of the Berezin transform. For $\Delta^{(\tau)}=b(\Theta)^{-\tau}\delta_0$ the proof of the signs works for every $\tau>0$, the ordering does not: for $\tau=1$, $|\Delta^{(1)}(0)|=d$ and $|\Delta^{(1)}(1)|=d(d-1)/2$, so it fails for every $d\ge3$.
 - *Size (numerical observation).* $|\Delta_{j,j-1}|/|\Delta_{j,j}|\approx1-1/(2j+1)$ as $j\to\infty$: the ordering is a finite-size effect, consistent with the planar limit, where the moduli at fixed $j-m$ tend to 2.
 
 ## 5. What was checked by computer
@@ -109,6 +119,7 @@ $$\frac{|\Delta_{j,m-1}|}{|\Delta_{j,m}|}<\sqrt{\frac{d-1}{d+1}}=\sqrt{\frac{j}{
 ## References
 
 - J. Denis, J. Davis, R. B. Mann, J. Martin, Quantum 8, 1550 (2024), arXiv:2304.09006: the eigenvalues, eq. (8), and the conjecture, eq. (12).
+- [WH] X. Wang and X. Hou, *Exact Outradii of Absolutely Wigner-Bounded Polytopes and Sharp Purity Thresholds for Spin Wigner Positivity*, Zenodo, https://doi.org/10.5281/zenodo.24581225 (version 2.0.0, 27 November 2026): Theorem 3. Read: the manuscript source at tag `v2.0.0` of github.com/vexpaer/spin-wigner-purity-bounds, the repository the Zenodo record points to.
 - NIST Digital Library of Mathematical Functions (DLMF), https://dlmf.nist.gov/: §14.10 (recurrences of Legendre functions), §18.5 (Rodrigues formulas), §34.1 and §34.2 (Clebsch–Gordan coefficients and $3j$ symbols).
 
 Fact 1 is the textbook description of irreducible tensor operators (Wigner–Eckart theorem); no source is cited for it.

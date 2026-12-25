@@ -46,3 +46,10 @@ Times are local (UTC+1), 24 December 2026. Work by Claude (AI agent) in one sess
 - The repository was made public at 18:37 (17:37 UTC) with the first commit; the filing of the issue waited for the contributor's approval of the revised references.
 - When re-checking the issue list before filing, issue #6920 was found (filed at 21:07, i.e. 20:07 UTC): same two statements, proved through a binomial expansion with positive weights and central differences, with the ratio bound $(4j+1)/(4j+3)$ and the expansion $|\Delta_{j,j-k}|=2-(2k+1)/(2j)+o(1/j)$. Its proof was read; its program was not run. Both arguments start from the kernel written as a function of the Casimir matrix applied to the top state; the rest differs.
 - Added after reading it: the Corollary of `proof.md` (ratio below $\sqrt{j/(j+1)}$), a direct consequence of Theorem 2, and check C5 in `verify.py`. Certificate regenerated; independent program run again.
+
+## After acceptance (25 December)
+
+- The review of the companion issue 7058 pointed to the preprint of X. Wang and X. Hou (Zenodo, doi:10.5281/zenodo.24581225, public since 27 November 2026), which our search before filing had missed. Read on 25 December: the manuscript source at tag `v2.0.0` of the repository the Zenodo record points to (introduction, the section on the SU(2) kernel, discussion). Its Lean files and scripts were not opened or run.
+- It already proves the sign alternation for every spin by the argument of section 2 of `proof.md`, the weighted inequality of our second remark, and both statements for $j\le9$. `proof.md` and `README.md` now credit it; what remains new is the strict ordering for all $m$ and the ratio bound.
+- Two corrections from the verification report of issue 6934: issue #6920 uses the same infinite product and the same square-root difference as this proof (the entry above said only that both start from a function of the Casimir matrix); the remark on the exponent $\tau=1$ holds for $d\ge3$, not for $d=2$.
+- No statement of the theorem, proof step, code or certificate was changed.

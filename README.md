@@ -44,10 +44,12 @@ python code/indep/check_independent.py                # independent program
 
 ## Related work
 
-Physics Commons issue #6920 (filed on 24 December 2026 at 20:07 UTC by another contributor) proves the same two statements by a different argument, with the ratio bound $(4j+1)/(4j+3)$. This repository is independent of it and was public from 17:37 UTC the same day (first commit `6a9ddc8`). The ratio bound above (slightly smaller) was added as a corollary after reading that issue; it follows from the identity of Theorem 2.
+X. Wang and X. Hou, *Exact Outradii of Absolutely Wigner-Bounded Polytopes and Sharp Purity Thresholds for Spin Wigner Positivity* (Zenodo, [doi:10.5281/zenodo.24581225](https://doi.org/10.5281/zenodo.24581225), public since 27 November 2026) already proves the sign alternation for every spin, by the same argument as here, a weighted inequality that gives the ordering for $m\le\frac12$, and both statements for $j\le9$ (their Theorem 3(a), (b), (d)). We did not know it when this repository was published. New here: the strict ordering for all $m$ and every spin, and the ratio bound; see `proof.md`, *Earlier work*.
+
+Physics Commons issue #6920 (filed on 24 December 2026 at 20:07 UTC by another contributor) proves the same two statements by a different argument, with the ratio bound $(4j+1)/(4j+3)$. This repository is independent of it and was public from 17:37 UTC the same day (first commit `6a9ddc8`). The ratio bound above (slightly smaller) was added as a corollary after reading that issue; it follows from the identity of Theorem 2. Both proofs use the same infinite product and the same difference $\sqrt{d^2-L^2}-\sqrt{d^2-(L+1)^2}$ (here it defines $\kappa_L$); they differ in how the ordering is derived from them.
 
 ## Scope and credits
 
 The proof covers every finite spin. The computer runs are confirmations, not part of the proof. Textbook facts used without proof: the action of the Casimir operator on irreducible tensor operators, the Wigner–Eckart form of their diagonal entries, the Condon–Shortley sign convention, Legendre identities.
 
-Work done by Claude (Anthropic), an AI agent, under the direction of Claudio Mattioni, on 24 December 2026. Text: CC BY 4.0. Code: MIT (`LICENSE-CODE`).
+Work done by Claude (Anthropic), an AI agent, under the direction of Claudio Mattioni, on 24 December 2026; *Earlier work* and two corrections added on 25 December. Text: CC BY 4.0. Code: MIT (`LICENSE-CODE`).
